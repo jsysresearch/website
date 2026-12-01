@@ -377,3 +377,41 @@
   langid = {english},
   review_url = {https://openreview.net/forum?id=P67TGZSttt}
 }
+
+@article{2026-11-15-najdSol,
+  type = {Solution},
+  title = {Hierarchical {{Functionality-Oriented Layer-2 Scaling}} for {{Decentralized Resource Markets}}},
+  author = {Najd, Mohamed E. and Almashaqbeh, Ghada},
+  year = {2026},
+  month = nov,
+  journal = {Journal of Systems Research},
+  volume = {6},
+  number = {1},
+  issn = {2770-5501},
+  doi = {10.5070/SR3.70464},
+  url = {https://escholarship.org/uc/item/15v2q176},
+  urldate = {2026-11-30},
+  abstract = {Decentralized resource markets are Web 3.0 applications that build open-access platforms for trading digital resources. They promise cost reduction, transparency, and flexible service provision. However, these markets suffer from scalability problems due to their large workloads that must be processed in a timely manner.  We introduce marketPrism, a secure hybrid sidechain-sharding layer-2 solution for decentralized resource markets. marketPrism enables effective scaling by accounting for the work models and traffic patterns of these markets. It parallelizes traffic processing by leveraging dependent sidechains and functionality-oriented workload splitting that assigns each market module its own sidechain. Different from sharding, marketPrism does not incur any cross-sidechain transactions that tend to be costly. Moreover, it introduces hierarchical workload sharing that further sub-divides overloaded modules, and weighted miner assignment that assigns miners with vested interest to critical modules’ sidechains to promote resilience. marketPrism also enables blockchain pruning to reduce the market storage footprint. Besides analyzing security, we build a proof-of-concept implementation for a distributed file storage market as a use case. Our experiments show that, compared to a single sidechain-based prior solution, marketPrism boosts throughput by 4x and reduces confirmation latency by 5x. Also, they show that marketPrism outperforms sharding by 2.5x in throughput and 3.5x in latency.},
+  area = {Distributed Consensus},
+  langid = {english},
+  review_url = {https://zenodo.org/records/24550788/files/Sol_Layer_2_Scaling_Reviews.pdf}
+}
+
+@article{2026-11-15-sutraSol,
+  type = {Solution},
+  title = {Fast {{State-Machine Replication}} for {{Byzantine Systems}} and {{Blockchain}}},
+  author = {Sutra, Pierre and Shprenger, Konstantin and Rezende, Tuanir Fran{\c c}a},
+  year = {2026},
+  month = nov,
+  journal = {Journal of Systems Research},
+  volume = {6},
+  number = {1},
+  issn = {2770-5501},
+  doi = {10.5070/SR3.70465},
+  url = {https://escholarship.org/uc/item/1mr7w8rs},
+  urldate = {2026-11-30},
+  abstract = {State-machine replication (SMR) hardened for Byzantine fault-tolerance (BFT) is a cornerstone of modern distributed systems. In particular, BFT SMR provides the foundation for modern blockchains. Standard BFT SMR protocols rely on a leader replica to order commands submitted by clients to the replicated state machine. Some of these protocols allow a command to execute at the leader after just two message delays. Another class of protocols is leaderless, permitting each replica to progress as long as it contacts enough of its peers. Leaderless protocols distribute the client load evenly and avoid the potential disruptions caused by a Byzantine leader. They can also leverage application-level commutativity for better performance. Unfortunately, to date, existing leaderless solutions take more than two message delays to order a command, or they slow down as soon as a single pair of non-commuting commands is detected. In this paper, we address this limitation. We present the first fast BFT SMR protocol. This protocol executes conflict-free commands after a single round-trip from any replica in the system. The protocol is explained with the help of a general framework to create correct-by-design leaderless BFT SMR protocols. To demonstrate the utility of the framework, we also present a Byzantine fault-tolerant variation of Egalitarian Paxos and a leaderless protocol tailored for large-scale deployments. Finally, discrete-event simulations with up to a thousand replicas show that our protocols scale and that the fast one achieves a 2–5× lower median latency than the state of the art.},
+  area = {Distributed Consensus},
+  langid = {english},
+  review_url = {https://zenodo.org/records/24550788/files/Sol_Fast_State_Machine_Replication_Reviews.pdf}
+}

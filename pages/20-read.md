@@ -3,6 +3,10 @@ permalink: /read
 toc: false
 ---
 
+# Volume 6 (2026)
+
+{% bibliography --query @*[volume=6] %}
+
 # Volume 5 (2025)
 
 {% bibliography --query @*[volume=5] %}
